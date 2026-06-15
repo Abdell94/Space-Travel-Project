@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Space Travel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>🚀 Space Travel Simulator</h1>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Select Destination</h2>
+      <select id="planetSelect"></select>
+
+      <!-- FIX: single button only -->
+      <button id="launchBtn" onclick="startMission()">Launch Mission</button>
+    </section>
+
+    <section>
+      <h2>Mission Status</h2>
+      <p id="status">Idle</p>
+    </section>
+
+    <section>
+      <h2>Planet Info</h2>
+      <div id="planetInfo">Select a planet to see details</div>
+    </section>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
